@@ -1,0 +1,534 @@
+{
+ "name": "Rokket dApp catalog",
+ "version": 1,
+ "dapps": [
+  {
+   "id": "ipfs.app.pulsex.com",
+   "name": "PulseX",
+   "url": "https://ipfs.app.pulsex.com",
+   "icon": "https://tokens.app.pulsex.com/images/tokens/0x95B303987A60C71504D99Aa1b13B4DA07b0790ab.png",
+   "description": "A Uniswap fork that rewards liquidity providers with PLSX tokens, aiming to provide the best trading experience and yield farming opportunities on PulseChain",
+   "chainIds": [
+    369
+   ],
+   "category": "Exchange"
+  },
+  {
+   "id": "dex.9mm.pro",
+   "name": "9mm",
+   "url": "https://dex.9mm.pro/liquidity/140476?chain=pulsechain",
+   "icon": "https://dex.9mm.pro/homeLogo.png",
+   "description": "Meet 9x market",
+   "chainIds": [
+    369
+   ],
+   "category": "DeFi"
+  },
+  {
+   "id": "app.9inch.io",
+   "name": "9INCH",
+   "url": "https://app.9inch.io/?chain=pulsechain",
+   "icon": "https://assets.coingecko.com/coins/images/32662/standard/9INCH-logo.png?1698901092",
+   "description": "9 inch",
+   "chainIds": [
+    1,
+    369
+   ],
+   "category": "Exchange"
+  },
+  {
+   "id": "app.piteas.io",
+   "name": "Piteas",
+   "url": "https://app.piteas.io/",
+   "icon": "https://sacrifice.piteas.io/img/logo-icon.png",
+   "description": "Piteas is a decentralized exchange (DEX) aggregator that provides the latest in swap technology",
+   "chainIds": [
+    369
+   ],
+   "category": "Exchange"
+  },
+  {
+   "id": "pulseswap.io",
+   "name": "PulseSwap.io",
+   "url": "https://pulseswap.io",
+   "icon": "https://raw.githubusercontent.com/thepulsewallet/assets/refs/heads/main/dapps/pulseswap/logo.png",
+   "description": "The Aggregator of Aggregators",
+   "chainIds": [
+    1,
+    10,
+    56,
+    137,
+    369,
+    8453,
+    42161,
+    43114
+   ],
+   "category": "Exchange"
+  },
+  {
+   "id": "phux.io",
+   "name": "The PH Universe Xchange",
+   "url": "https://phux.io/#/pulse",
+   "icon": "https://assets.coingecko.com/markets/images/1202/small/phux.jpeg?1690946772",
+   "description": "The PH Universe Xchange",
+   "chainIds": [
+    369
+   ],
+   "category": "Exchange"
+  },
+  {
+   "id": "dapp.phame.io",
+   "name": "Phame",
+   "url": "https://dapp.phame.io/#/trade",
+   "icon": "https://assets.coingecko.com/coins/images/31825/small/CG_Logo.png?1695207362",
+   "description": "Phame dApp",
+   "chainIds": [
+    369
+   ],
+   "category": "Exchange"
+  },
+  {
+   "id": "app.1inch.io",
+   "name": "1 INCH",
+   "url": "https://app.1inch.io/",
+   "icon": "https://assets.coingecko.com/coins/images/13469/standard/1inch-token.png?1696513230",
+   "description": "1INCH Network",
+   "chainIds": [
+    1,
+    10,
+    56,
+    137,
+    369,
+    8453,
+    42161,
+    43114,
+    324
+   ],
+   "category": "Exchange"
+  },
+  {
+   "id": "app.pulse.domains?ref=wallets.pls",
+   "name": "Pulse Domains",
+   "url": "https://app.pulse.domains?ref=wallets.pls",
+   "icon": "https://assets-global.website-files.com/62d61345b4ae5b6afa3da657/637edd25937b311e306e82ee_webclip.png",
+   "description": "Decentralized naming for wallets, websites, & more",
+   "chainIds": [
+    369
+   ],
+   "category": "Exchange"
+  },
+  {
+   "id": "smolrefuel.com",
+   "name": "SmolRefuel",
+   "url": "https://smolrefuel.com/",
+   "icon": "https://raw.githubusercontent.com/thepulsewallet/assets/main/dapps/SmolRefuel/smolrefuel_logo.png",
+   "description": "SmolRefuel",
+   "chainIds": [
+    1,
+    10,
+    56,
+    137,
+    369,
+    8453,
+    42161,
+    43114,
+    324
+   ],
+   "category": "Exchange"
+  },
+  {
+   "id": "gibs.finance",
+   "name": "Gibs",
+   "url": "https://gibs.finance/bridge",
+   "icon": "https://raw.githubusercontent.com/thepulsewallet/assets/main/dapps/gibsFinance/logo.png",
+   "description": "Ether delivery protect your privacy, keep custody of your tokens",
+   "chainIds": [
+    1,
+    369
+   ],
+   "category": "Exchange"
+  },
+  {
+   "id": "investdex.io",
+   "name": "InvestDEX",
+   "url": "https://investdex.io/",
+   "icon": "https://raw.githubusercontent.com/thepulsewallet/assets/main/dapps/investdex/invest-dex.cfe78605.png",
+   "description": "First Crypto Workstation, Organizational Tool, Live Prices, Real-Time Data & Charts",
+   "chainIds": [
+    369,
+    1,
+    56,
+    10,
+    137,
+    43114,
+    42161
+   ],
+   "category": "DeFi"
+  },
+  {
+   "id": "gopulse.com",
+   "name": "GoPulseX",
+   "url": "https://gopulse.com/x/embed?r=0xd3b566722f817b548d26d39970880fc2ee5c08e6",
+   "icon": "https://raw.githubusercontent.com/thepulsewallet/assets/main/dapps/gopulse/logo.jpeg",
+   "description": "GoPulseX is PulseChain's all-in-one trading platform that saves and earns you money",
+   "chainIds": [
+    369
+   ],
+   "category": "Exchange"
+  },
+  {
+   "id": "ipfs.bridge.pulsechain.com",
+   "name": "Pulsechain Bridge",
+   "url": "https://ipfs.bridge.pulsechain.com",
+   "icon": "https://storage.googleapis.com/subgraph-images/1641537036090Artboard%202.png",
+   "description": "PulseChain's Decentralized Bridge for tranfering assets from other blockchain networks to PulseChain",
+   "chainIds": [
+    369
+   ],
+   "category": "Bridge"
+  },
+  {
+   "id": "portalxswap.io",
+   "name": "PortalXSwap",
+   "url": "https://portalxswap.io/",
+   "icon": "https://portalxswap.io/assets/images/portalx-logo.png",
+   "description": "Portal X Swap of Power city",
+   "chainIds": [
+    1,
+    10,
+    56,
+    137,
+    369,
+    8453,
+    42161,
+    43114,
+    900
+   ],
+   "category": "Bridge"
+  },
+  {
+   "id": "letsexchange.io",
+   "name": "LetsExchange",
+   "url": "https://letsexchange.io/",
+   "icon": "https://raw.githubusercontent.com/thepulsewallet/assets/main/dapps/letsexchange/logo_400x400.png",
+   "description": "A crypto exchange that saves you time and money. It is free to use, has no limits, and is built by experts",
+   "chainIds": [
+    369
+   ],
+   "category": "Bridge"
+  },
+  {
+   "id": "changenow.io",
+   "name": "Change Now",
+   "url": "https://changenow.io/",
+   "icon": "https://s2.coinmarketcap.com/static/img/coins/64x64/3893.png",
+   "description": "Change Now",
+   "chainIds": [
+    1,
+    10,
+    56,
+    137,
+    369,
+    8453,
+    42161,
+    43114,
+    900
+   ],
+   "category": "Exchange"
+  },
+  {
+   "id": "app.pulseln.com",
+   "name": "Pulse LN",
+   "url": "https://app.pulseln.com/?ref=4kq7O900166s251o982q60q73314224sp6Rr9P42R0",
+   "icon": "https://pulseln.com/img/wordmarkShort.png",
+   "description": "PulseChain's Fastest Fiat Onramp",
+   "chainIds": [
+    1,
+    10,
+    56,
+    137,
+    369,
+    8453,
+    42161
+   ],
+   "category": "Bridge"
+  },
+  {
+   "id": "go.liquidloans.io",
+   "name": "Liquid Loan",
+   "url": "https://go.liquidloans.io/#/",
+   "icon": "https://raw.githubusercontent.com/thepulsewallet/assets/main/dapps/liquidloan/logo.jpeg",
+   "description": "Liquid Loans is the first truly decentralized lending protocol built specifically for PulseChain",
+   "chainIds": [
+    369
+   ],
+   "category": "DeFi"
+  },
+  {
+   "id": "hedron.pro",
+   "name": "Hedron",
+   "url": "https://hedron.pro/#/dapp",
+   "icon": "https://hedron.pro/img/brand/white_center.png",
+   "description": "Take advantage of your HEX stake's maturity",
+   "chainIds": [
+    369
+   ],
+   "category": "DeFi"
+  },
+  {
+   "id": "www.hex.com",
+   "name": "HEXCrypto",
+   "url": "https://www.hex.com/",
+   "icon": "https://assets.coingecko.com/coins/images/10103/small/HEX-logo.png?1575942673",
+   "description": "HEX Transfer and Stake",
+   "chainIds": [
+    1,
+    369
+   ],
+   "category": "DeFi"
+  },
+  {
+   "id": "www.core.powercity.io",
+   "name": "Powercity Core",
+   "url": "https://www.core.powercity.io/",
+   "icon": "https://raw.githubusercontent.com/thepulsewallet/assets/main/dapps/plstart/Powercity_Core_logo.png",
+   "description": "",
+   "chainIds": [
+    369
+   ],
+   "category": "DeFi"
+  },
+  {
+   "id": "impls.finance",
+   "name": "IMPLS Finance",
+   "url": "https://impls.finance/",
+   "icon": "https://www.gitbook.com/cdn-cgi/image/width=40,dpr=2,height=40,fit=contain,format=auto/https%3A%2F%2F1666019720-files.gitbook.io%2F~%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FKSqllTN49vzDFIxXLfLO%252Ficon%252FoeDsKJaDcU6ugKjRzrME%252Ftoken.png%3Falt%3Dmedia%26token%3D1c503d2e-a6f1-46b0-a07c-fc3c7e8271c4",
+   "description": "IMPLS Finance",
+   "chainIds": [
+    369
+   ],
+   "category": "DeFi"
+  },
+  {
+   "id": "app.icosa.pro",
+   "name": "ICOSA",
+   "url": "https://app.icosa.pro/",
+   "icon": "https://icosa.pro/img/ICSA.b752eb7d.png",
+   "description": "HEDRON STAKING IS HERE",
+   "chainIds": [
+    1,
+    369
+   ],
+   "category": "DeFi"
+  },
+  {
+   "id": "app.vouch.run",
+   "name": "Vouch",
+   "url": "https://app.vouch.run/PLS/",
+   "icon": "https://raw.githubusercontent.com/thepulsewallet/assets/refs/heads/main/dapps/vouch.png",
+   "description": "Liquid Staking on PulseChain",
+   "chainIds": [
+    369
+   ],
+   "category": "DeFi"
+  },
+  {
+   "id": "dapp.betterbank.io",
+   "name": "Betterbank",
+   "url": "https://dapp.betterbank.io/",
+   "icon": "https://raw.githubusercontent.com/thepulsewallet/assets/refs/heads/main/dapps/betterbank/logo.png",
+   "description": "Revolutionary DeFi (Decentralized Finance) protocol",
+   "chainIds": [
+    369
+   ],
+   "category": "DeFi"
+  },
+  {
+   "id": "pump.tires",
+   "name": "PUMP Tires",
+   "url": "https://pump.tires/",
+   "icon": "https://pump.tires/images/pumptires-symbol.png",
+   "description": "The easiest way to create and launch coins on PulseChain",
+   "chainIds": [
+    369
+   ],
+   "category": "DeFi"
+  },
+  {
+   "id": "app.2phux.io",
+   "name": "2PHUX",
+   "url": "https://app.2phux.io",
+   "icon": "https://raw.githubusercontent.com/thepulsewallet/assets/main/dapps/plstart/2PHUX_logo.png",
+   "description": "",
+   "chainIds": [
+    369
+   ],
+   "category": "DeFi"
+  },
+  {
+   "id": "app.hocuspocus.finance",
+   "name": "Hocus Pocus",
+   "url": "https://app.hocuspocus.finance/",
+   "icon": "https://raw.githubusercontent.com/thepulsewallet/assets/main/dapps/plstart/Hocus_Pocus_logo.png",
+   "description": "",
+   "chainIds": [
+    369
+   ],
+   "category": "DeFi"
+  },
+  {
+   "id": "functionisland.com",
+   "name": "Function Island",
+   "url": "https://functionisland.com/",
+   "icon": "https://raw.githubusercontent.com/thepulsewallet/assets/main/dapps/plstart/Function_Island_logo.png",
+   "description": "",
+   "chainIds": [
+    369
+   ],
+   "category": "DeFi"
+  },
+  {
+   "id": "app.growthdefi.com",
+   "name": "GrowthDeFi",
+   "url": "https://app.growthdefi.com/",
+   "icon": "https://raw.githubusercontent.com/thepulsewallet/assets/main/dapps/plstart/GrowthDeFi_logo.png",
+   "description": "",
+   "chainIds": [
+    369
+   ],
+   "category": "DeFi"
+  },
+  {
+   "id": "www.dexfinance.com",
+   "name": "dexfinance",
+   "url": "https://www.dexfinance.com/",
+   "icon": "https://raw.githubusercontent.com/thepulsewallet/assets/main/dapps/plstart/dexfinance_logo.png",
+   "description": "dexfinance.com",
+   "chainIds": [
+    369
+   ],
+   "category": "DeFi"
+  },
+  {
+   "id": "app.finvesta.io",
+   "name": "Finvesta",
+   "url": "https://app.finvesta.io/",
+   "icon": "https://raw.githubusercontent.com/thepulsewallet/assets/main/dapps/plstart/Finvesta_logo.png",
+   "description": "",
+   "chainIds": [
+    369
+   ],
+   "category": "DeFi"
+  },
+  {
+   "id": "pulselitecoin.app",
+   "name": "PulseLitecoin",
+   "url": "https://pulselitecoin.app/",
+   "icon": "https://raw.githubusercontent.com/thepulsewallet/assets/main/dapps/plstart/PulseLitecoin_logo.png",
+   "description": "",
+   "chainIds": [
+    369
+   ],
+   "category": "DeFi"
+  },
+  {
+   "id": "degenprotocol.io",
+   "name": "Degen Protocol",
+   "url": "https://degenprotocol.io/app",
+   "icon": "https://raw.githubusercontent.com/thepulsewallet/assets/main/dapps/plstart/Degen_Protocol_logo.png",
+   "description": "",
+   "chainIds": [
+    369
+   ],
+   "category": "DeFi"
+  },
+  {
+   "id": "emit.farm",
+   "name": "Emit Farm",
+   "url": "https://emit.farm",
+   "icon": "https://raw.githubusercontent.com/thepulsewallet/assets/main/dapps/Emit%20Farm/logo.jpg",
+   "description": "Decentralized Yield, Distributed Power",
+   "chainIds": [
+    369
+   ],
+   "category": "DeFi"
+  },
+  {
+   "id": "plsfolio.com",
+   "name": "PLSfolio",
+   "url": "https://plsfolio.com",
+   "icon": "https://raw.githubusercontent.com/thepulsewallet/assets/refs/heads/main/dapps/PLSfolio/plsfolio_log.jpg",
+   "description": "All in one PulseChain tool for portfolio tracking, chain analysis, statistics and more",
+   "chainIds": [
+    369
+   ],
+   "category": "Analytics"
+  },
+  {
+   "id": "apphex.win",
+   "name": "AppHex",
+   "url": "https://apphex.win/chain/",
+   "icon": "https://raw.githubusercontent.com/thepulsewallet/assets/main/dapps/AppHex/logo.png",
+   "description": "PulseChain Charts",
+   "chainIds": [
+    369
+   ],
+   "category": "Analytics"
+  },
+  {
+   "id": "www.g4mm4.io",
+   "name": "G4MM4",
+   "url": "https://www.g4mm4.io/",
+   "icon": "https://pbs.twimg.com/profile_images/1809010144312696833/xBrjsi2r_400x400.jpg",
+   "description": "Open Public Borderless Censorship-Resistant",
+   "chainIds": [
+    369
+   ],
+   "category": "Analytics"
+  },
+  {
+   "id": "pulsecoinlist.com",
+   "name": "PulseCoinList",
+   "url": "https://pulsecoinlist.com/",
+   "icon": "https://pbs.twimg.com/profile_images/1678880259163279360/Zs2-DbRT_400x400.jpg",
+   "description": "The PulseChain",
+   "chainIds": [
+    369
+   ],
+   "category": "Analytics"
+  },
+  {
+   "id": "debank.com",
+   "name": "Debank",
+   "url": "https://debank.com",
+   "icon": "https://raw.githubusercontent.com/DeBankDeFi/logo/refs/heads/master/DeBank/debank-icon.png",
+   "description": "Whale Asset Tracking, Paid Consultations, and Web3 Dynamic Community",
+   "chainIds": [
+    369
+   ],
+   "category": "Analytics"
+  },
+  {
+   "id": "revoke.cash",
+   "name": "RevokeCash",
+   "url": "https://revoke.cash/",
+   "icon": "https://raw.githubusercontent.com/thepulsewallet/assets/main/dapps/revokecash/logo_400x400.jpeg",
+   "description": "Revoke Cash",
+   "chainIds": [
+    369
+   ],
+   "category": "DeFi"
+  },
+  {
+   "id": "beatbox.market",
+   "name": "Beatbox Market",
+   "url": "https://beatbox.market/",
+   "icon": "https://raw.githubusercontent.com/thepulsewallet/assets/main/dapps/beatbox/beatbox-logo.5e037ba4.png",
+   "description": "Beatbox Market",
+   "chainIds": [
+    369
+   ],
+   "category": "NFT"
+  }
+ ]
+}
